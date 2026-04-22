@@ -1,0 +1,28 @@
+{
+  "project": {
+    "name": "sts-ai",
+    "type": "node-cli",
+    "language": "typescript",
+    "packageManager": "pnpm",
+    "description": "AI-powered agentic setup CLI — scaffolds repos for AI-assisted coding workflows."
+  },
+  "entrypoints": {
+    "source": "src/index.ts",
+    "build": "dist/index.js",
+    "bin": "sts-ai"
+  },
+  "commands": {
+    "install": "pnpm install",
+    "build": "pnpm build",
+    "dev": "pnpm dev",
+    "lint": "pnpm lint",
+    "format": "pnpm format",
+    "typecheck": "pnpm typecheck",
+    "run": "pnpm start"
+  },
+  "conventions": {
+    "moduleType": "esm",
+    "importExtensions": ".js",
+    "style": "biome"
+  }
+}

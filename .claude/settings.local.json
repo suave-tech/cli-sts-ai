@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install *)",
+      "Bash(node dist/index.js --version)",
+      "Bash(node dist/index.js --help)",
+      "Bash(node dist/index.js audit .)",
+      "Bash(mkdir -p /tmp/sts-ai-test)",
+      "Read(//tmp/**)",
+      "Bash(node /Users/alo/Desktop/dev/alo/suave/cli-sts-ai/dist/index.js setup --dry-run --yes .)",
+      "Read(//private/tmp/sts-ai-test/**)",
+      "Bash(mkdir -p /tmp/sts-ai-test2)",
+      "Bash(env -u ANTHROPIC_API_KEY -u STS_AI_API_KEY node /Users/alo/Desktop/dev/alo/suave/cli-sts-ai/dist/index.js setup --yes .)",
+      "Bash(pnpm biome *)",
+      "Bash(env -u ANTHROPIC_API_KEY -u STS_AI_API_KEY node /Users/alo/Desktop/dev/alo/suave/cli-sts-ai/dist/index.js setup --dry-run --yes .)",
+      "Bash(pnpm link *)",
+      "Bash(sts-ai --version)",
+      "Bash(sts-ai --help)"
+    ]
+  }
+}
