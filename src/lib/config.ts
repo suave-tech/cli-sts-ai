@@ -8,7 +8,7 @@ export interface AgenticFileSpec {
   required?: boolean;
 }
 
-export interface StsAiConfig {
+export interface SuaveConfig {
   agenticFiles: AgenticFileSpec[];
   model?: string;
   provider?: "anthropic";
@@ -23,17 +23,17 @@ export const DEFAULT_AGENTIC_FILES: AgenticFileSpec[] = [
   { type: "dir", path: ".agent", label: "Alt agent directory" },
 ];
 
-export const DEFAULT_CONFIG: StsAiConfig = {
+export const DEFAULT_CONFIG: SuaveConfig = {
   agenticFiles: DEFAULT_AGENTIC_FILES,
   provider: "anthropic",
   model: "claude-sonnet-4-6",
 };
 
-export async function loadConfig(cwd: string): Promise<StsAiConfig> {
-  const configPath = path.join(cwd, ".sts-ai", "config.json");
+export async function loadConfig(cwd: string): Promise<SuaveConfig> {
+  const configPath = path.join(cwd, ".suave", "config.json");
   try {
     const raw = await fs.readFile(configPath, "utf8");
-    const user = JSON.parse(raw) as Partial<StsAiConfig>;
+    const user = JSON.parse(raw) as Partial<SuaveConfig>;
     return {
       ...DEFAULT_CONFIG,
       ...user,

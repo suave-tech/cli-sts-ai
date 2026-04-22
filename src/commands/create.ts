@@ -50,7 +50,7 @@ export async function runCreate(opts: CreateOptions): Promise<void> {
   console.log(
     [
       "",
-      `  ${pc.bold("What sts-ai will generate:")}`,
+      `  ${pc.bold("What suave will generate:")}`,
       `  ${pc.green("→")} ${pc.cyan("CLAUDE.md")}             System prompt for Claude Code`,
       `  ${pc.green("→")} ${pc.cyan("AGENTS.md")}             Provider-agnostic agent spec`,
       `  ${pc.green("→")} ${pc.cyan("CHANGELOG.md")}          Changelog scaffold`,
@@ -65,7 +65,7 @@ export async function runCreate(opts: CreateOptions): Promise<void> {
   let isTypeScript = detected.isTypeScript;
 
   if (opts.yes) {
-    description = `A new software project called ${name}, scaffolded with sts-ai.`;
+    description = `A new software project called ${name}, scaffolded with suave.`;
     language = isTypeScript ? "TypeScript" : undefined;
   } else {
     const answer = await p.group(

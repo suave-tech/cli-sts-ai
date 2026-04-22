@@ -1,10 +1,10 @@
 {
-  "name": "sts-ai",
+  "name": "@suavetech/cli",
   "version": "0.1.0",
   "description": "AI-powered agentic setup CLI — scaffolds repos and directories for AI-assisted coding workflows.",
   "type": "module",
   "bin": {
-    "sts-ai": "./dist/index.js"
+    "suave": "./dist/index.js"
   },
   "files": [
     "dist",

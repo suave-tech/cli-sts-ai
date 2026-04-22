@@ -1,11 +1,11 @@
-# AGENTS.md — sts-ai
+# AGENTS.md — @suavetech/cli
 
 Provider-agnostic guidance for AI coding agents working in this repository
 (Claude, Cursor, Codex, Aider, Windsurf, etc.).
 
 ## What this project is
 
-A Node.js + TypeScript CLI (`sts-ai`) that scaffolds agentic files and optional TypeScript
+A Node.js + TypeScript CLI (`suave`) that scaffolds agentic files and optional TypeScript
 project structure by calling an LLM. Installed as a `bin` entry pointing at a single bundled
 ESM file in `dist/`.
 

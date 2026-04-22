@@ -48,7 +48,7 @@ export async function runAudit(opts: AuditOptions): Promise<void> {
   if (missingRequired.length > 0) {
     console.log(
       pc.yellow(
-        `  Tip: run ${pc.bold("sts-ai setup")} to generate the ${missingRequired.length} missing required file(s).`,
+        `  Tip: run ${pc.bold("suave setup")} to generate the ${missingRequired.length} missing required file(s).`,
       ),
     );
     process.exitCode = 1;

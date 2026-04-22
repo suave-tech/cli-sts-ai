@@ -10,7 +10,7 @@ const VERSION = "0.1.0";
 const program = new Command();
 
 program
-  .name("sts-ai")
+  .name("suave")
   .description("AI-powered agentic setup CLI")
   .version(VERSION, "-v, --version")
   .option("--verbose", "show verbose output including LLM prompts/responses")

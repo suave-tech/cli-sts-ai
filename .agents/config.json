@@ -1,6 +1,6 @@
 {
   "project": {
-    "name": "sts-ai",
+    "name": "@suavetech/cli",
     "type": "node-cli",
     "language": "typescript",
     "packageManager": "pnpm",
@@ -9,7 +9,7 @@
   "entrypoints": {
     "source": "src/index.ts",
     "build": "dist/index.js",
-    "bin": "sts-ai"
+    "bin": "suave"
   },
   "commands": {
     "install": "pnpm install",

@@ -19,7 +19,7 @@ export interface GenerateOptions {
 }
 
 export async function getApiKey(): Promise<string | undefined> {
-  return process.env.STS_AI_API_KEY ?? process.env.ANTHROPIC_API_KEY ?? (await getSavedApiKey());
+  return process.env.SUAVE_API_KEY ?? process.env.ANTHROPIC_API_KEY ?? (await getSavedApiKey());
 }
 
 export async function ensureApiKey(): Promise<string> {

@@ -6,7 +6,7 @@ interface GlobalConfig {
   apiKey?: string;
 }
 
-const CONFIG_DIR = path.join(os.homedir(), ".sts-ai");
+const CONFIG_DIR = path.join(os.homedir(), ".suave");
 const CONFIG_FILE = path.join(CONFIG_DIR, "config.json");
 
 export async function readGlobalConfig(): Promise<GlobalConfig> {
